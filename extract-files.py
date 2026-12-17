@@ -4,6 +4,8 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+from pathlib import Path
+
 from extract_utils.fixups_blob import (
     blob_fixup,
     blob_fixups_user_type,
@@ -14,6 +16,9 @@ from extract_utils.main import (
     ExtractUtils,
     ExtractUtilsModule,
 )
+from extract_utils.utils import file_path_sha1
+
+AUDIO_HAL = 'odm/lib/hw/audio.primary.msmnile.so'
 
 namespace_imports = [
     'vendor/oneplus/sm8150-common',
@@ -22,13 +27,6 @@ namespace_imports = [
 ]
 
 blob_fixups: blob_fixups_user_type = {
-    'odm/lib/hw/audio.primary.msmnile.so': blob_fixup()
-        .replace_needed('/vendor/lib/liba2dpoffload.so', '/odm/lib/liba2dpoffload.so')
-        .replace_needed('libaudioroute.so', 'libaudioroute-v34.so')
-        .sig_replace(
-            'f4 0f 9f e5 00 00 9f e7 00 00 90 e5 00 00 50 e3 b5 05 00 1a',
-            'e8009ae5010710e31000a0130c018a1500f020e3',
-        ),
     (
         'odm/lib64/libarcsoft_dualcam_bokeh_api.so',
         'odm/lib64/libarcsoft_dualcam_refocus_left.so',
@@ -38,7 +36,38 @@ blob_fixups: blob_fixups_user_type = {
         .add_needed('libshims_arcsoft_dualcam.so'),
 }  # fmt: skip
 
-module = ExtractUtilsModule(
+
+class GuacamolebModule(ExtractUtilsModule):
+    # The source-built HAL is listed for makefile generation only.
+    def parse(self, regenerate, section):
+        super().parse(regenerate, section)
+        self.audio_hal = Path(self.vendor_path, 'proprietary', AUDIO_HAL)
+        entries = (
+            f for group in self.proprietary_files
+            for f in group.file_list.all_files if f.dst == AUDIO_HAL
+        )
+        entry = next(entries, None)
+        if entry is None or not entry.hash:
+            raise SystemExit(f'Pin {AUDIO_HAL} in proprietary-files.txt')
+        if (not self.audio_hal.is_file()
+                or file_path_sha1(self.audio_hal) != entry.hash):
+            raise SystemExit(f'Restore the pinned prebuilt at {self.audio_hal}')
+
+    def cleanup(self, skip_firmware=False):
+        data = self.audio_hal.read_bytes()
+        try:
+            super().cleanup(skip_firmware)
+        finally:
+            self.audio_hal.parent.mkdir(parents=True, exist_ok=True)
+            self.audio_hal.write_bytes(data)
+
+    def process_file(self, file, *args, **kwargs):
+        if file.dst == AUDIO_HAL:
+            return True
+        return super().process_file(file, *args, **kwargs)
+
+
+module = GuacamolebModule(
     'guacamoleb',
     'oneplus',
     namespace_imports=namespace_imports,
