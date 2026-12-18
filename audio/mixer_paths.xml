@@ -59,11 +59,9 @@
     <ctl name="SLIMBUS_7_RX Audio Mixer MultiMedia14" value="0" />
     <ctl name="SLIMBUS_7_RX Audio Mixer MultiMedia15" value="0" />
     <ctl name="SLIMBUS_7_RX Audio Mixer MultiMedia16" value="0" />
-    <ctl name="SLIMBUS_7_RX Audio Mixer MultiMedia17" value="0" />
     <ctl name="SLIMBUS_6_RX Port Mixer SLIM_0_TX" value="0" />
     <ctl name="SLIMBUS_4_RX Audio Mixer MultiMedia1" value="0" />
     <ctl name="SLIMBUS_4_RX Audio Mixer MultiMedia2" value="0" />
-    <ctl name="SLIMBUS_4_RX Audio Mixer MultiMedia17" value="0" />
     <!-- #ifdef -->
     <ctl name="MultiMedia2 Mixer SLIM_0_TX" value="0" />
     <!-- #endif -->
@@ -75,13 +73,11 @@
     <ctl name="MultiMedia1 Mixer SLIM_4_TX" value="0" />
     <ctl name="MultiMedia1 Mixer SLIM_7_TX" value="0" />
     <ctl name="MultiMedia8 Mixer SLIM_0_TX" value="0" />
-    <ctl name="MultiMedia8 Mixer SLIM_4_TX" value="0" />
     <ctl name="MultiMedia8 Mixer SLIM_7_TX" value="0" />
     <ctl name="MultiMedia10 Mixer SLIM_0_TX" value="0" />
     <ctl name="MultiMedia10 Mixer SLIM_7_TX" value="0" />
     <ctl name="MultiMedia10 Mixer AFE_PCM_TX" value="0" />
     <ctl name="MultiMedia17 Mixer SLIM_0_TX" value="0" />
-    <ctl name="MultiMedia17 Mixer SLIM_4_TX" value="0" />
     <ctl name="MultiMedia17 Mixer SLIM_7_TX" value="0" />
 <!-- #ifdef  -->
 <!-- #yewenliang@MM.Audio, 2019/06/03, add for smartpa feedback record path -->
@@ -103,7 +99,6 @@
     <ctl name="DISPLAY_PORT Mixer MultiMedia14" value="0" />
     <ctl name="DISPLAY_PORT Mixer MultiMedia15" value="0" />
     <ctl name="DISPLAY_PORT Mixer MultiMedia16" value="0" />
-    <ctl name="DISPLAY_PORT Mixer MultiMedia17" value="0" />
     <ctl name="SLIMBUS_0_RX Audio Mixer MultiMedia1" value="0" />
     <ctl name="SLIMBUS_6_RX Audio Mixer MultiMedia1" value="0" />
     <ctl name="SLIMBUS_0_RX Audio Mixer MultiMedia2" value="0" />
@@ -152,8 +147,6 @@
     <ctl name="SLIMBUS_5_RX Audio Mixer MultiMedia16" value="0" />
     <ctl name="SLIMBUS_2_RX Audio Mixer MultiMedia16" value="0" />
     <ctl name="SLIMBUS_6_RX Audio Mixer MultiMedia16" value="0" />
-    <ctl name="SLIMBUS_0_RX Audio Mixer MultiMedia17" value="0" />
-    <ctl name="SLIMBUS_6_RX Audio Mixer MultiMedia17" value="0" />
     <ctl name="USB_AUDIO_RX Audio Mixer MultiMedia1" value="0" />
     <ctl name="USB_AUDIO_RX Audio Mixer MultiMedia2" value="0" />
     <ctl name="USB_AUDIO_RX Audio Mixer MultiMedia3" value="0" />
@@ -168,7 +161,6 @@
     <ctl name="USB_AUDIO_RX Audio Mixer MultiMedia14" value="0" />
     <ctl name="USB_AUDIO_RX Audio Mixer MultiMedia15" value="0" />
     <ctl name="USB_AUDIO_RX Audio Mixer MultiMedia16" value="0" />
-    <ctl name="USB_AUDIO_RX Audio Mixer MultiMedia17" value="0" />
     <ctl name="MultiMedia1 Mixer USB_AUDIO_TX" value="0" />
     <ctl name="MultiMedia2 Mixer USB_AUDIO_TX" value="0" />
     <ctl name="MultiMedia5 Mixer USB_AUDIO_TX" value="0" />
@@ -179,7 +171,6 @@
     <!-- #if OP_FEATURE_MM_RECORDING_SCREEN == 1-->
     <!-- zhanglixia@MM.Audio, 2019/07/13, add for screen record -->
     <ctl name="MultiMedia1 Mixer AFE_LOOPBACK_TX" value="0" />
-    <ctl name="AUDIO_REF_EC_UL1 MUX" value="ZERO" />
     <ctl name="EC Reference Channels" value="One" />
     <ctl name="EC Reference Bit Format" value="S16_LE" />
     <ctl name="EC Reference SampleRate" value="48000" />
@@ -269,7 +260,6 @@
     <ctl name="AFE_PCM_RX Audio Mixer MultiMedia14" value="0" />
     <ctl name="AFE_PCM_RX Audio Mixer MultiMedia15" value="0" />
     <ctl name="AFE_PCM_RX Audio Mixer MultiMedia16" value="0" />
-    <ctl name="AFE_PCM_RX Audio Mixer MultiMedia17" value="0" />
     <ctl name="MultiMedia1 Mixer AFE_PCM_TX" value="0" />
     <ctl name="MultiMedia17 Mixer AFE_PCM_TX" value="0" />
     <ctl name="AFE_PCM_RX Audio Mixer MultiMedia5" value="0" />
@@ -282,7 +272,6 @@
     <ctl name="SLIMBUS6_DL_HL Switch" value="0" />
     <ctl name="MultiMedia1 Mixer SLIM_8_TX" value="0" />
     <ctl name="MultiMedia2 Mixer SLIM_8_TX" value="0" />
-    <ctl name="MultiMedia17 Mixer SLIM_8_TX" value="0" />
     <!-- fm end -->
 
     <!-- Multimode Voice1 -->
@@ -339,8 +328,6 @@
     <!--v-ye.liy@oneplus.com @MM.Audio, 2020/11/13,Update MultMedia for call record end-->
     <ctl name="MultiMedia8 Mixer VOC_REC_UL" value="0" />
     <ctl name="MultiMedia8 Mixer VOC_REC_DL" value="0" />
-    <ctl name="MultiMedia17 Mixer VOC_REC_UL" value="0" />
-    <ctl name="MultiMedia17 Mixer VOC_REC_DL" value="0" />
     <!-- Incall Recording End -->
 
     <!-- Incall Music -->
@@ -366,7 +353,6 @@
     <ctl name="SLIMBUS_7_RX Audio Mixer MultiMedia4" value="0" />
     <ctl name="SLIMBUS_7_RX Audio Mixer MultiMedia5" value="0" />
     <ctl name="SLIMBUS_7_RX Audio Mixer MultiMedia6" value="0" />
-    <ctl name="SLIMBUS_7_RX Audio Mixer MultiMedia17" value="0" />
     <ctl name="MultiMedia1 Mixer SLIM_7_TX" value="0" />
     <!-- #ifdef -->
     <!-- wangbuqing,config hifi-record btsco ,20190326  -->
@@ -396,18 +382,6 @@
 
     <ctl name="AFE_PCM_RX Audio Mixer MultiMedia3" value="0" />
 
-    <!-- Codec controls -->
-    <!-- WSA controls -->
-    <ctl name="SpkrLeft COMP Switch" value="0" />
-    <ctl name="SpkrRight COMP Switch" value="0" />
-    <ctl name="SpkrLeft BOOST Switch" value="0" />
-    <ctl name="SpkrRight BOOST Switch" value="0" />
-    <ctl name="SpkrLeft VISENSE Switch" value="0" />
-    <ctl name="SpkrRight VISENSE Switch" value="0" />
-    <ctl name="SpkrLeft SWR DAC_Port Switch" value="0" />
-    <ctl name="SpkrRight SWR DAC_Port Switch" value="0" />
-    <ctl name="SpkrLeft WSA PA Gain" value="G_0_DB" />
-
     <!-- Volume controls -->
     <ctl name="LINEOUT1 Volume" value="13" />
     <ctl name="LINEOUT2 Volume" value="13" />
@@ -421,8 +395,6 @@
     <ctl name="RX2 Digital Volume" value="84" />
     <ctl name="RX3 Digital Volume" value="84" />
     <ctl name="RX4 Digital Volume" value="84" />
-    <ctl name="RX5 Digital Volume" value="84" />
-    <ctl name="RX6 Digital Volume" value="84" />
     <ctl name="RX7 Digital Volume" value="84" />
     <ctl name="ADC1 Volume" value="12" />
     <ctl name="ADC2 Volume" value="12" />
@@ -516,7 +488,7 @@
     <ctl name="CDC_IF TX8 MUX" value="ZERO" />
     <ctl name="CDC_IF TX9 MUX" value="ZERO" />
     <ctl name="CDC_IF TX10 MUX" value="ZERO" />
-    <ctl name="CDC_IF TX13 MUX" value="ZERO" />
+    <ctl name="CDC_IF TX13 MUX" value="CDC_DEC_5" />
 
     <!-- Interpolator chain controls -->
     <ctl name="RX INT0_1 MIX1 INP0" value="ZERO" />
@@ -620,9 +592,6 @@
 
     <!-- Codec controls end -->
 
-    <!-- mixer control to disable lowlatency qos voting -->
-    <ctl name="MultiMedia5_RX QOS Vote" value="Disable" />
-    <!-- mixer control to disable lowlatency qos voting end -->
     <!-- #ifdef -->
     <ctl name="QUAT_MI2S_RX Audio Mixer MultiMedia1" value="0" />
     <ctl name="SLIMBUS_0_RX Audio Mixer MultiMedia5" value="0" />
@@ -635,11 +604,7 @@
     <ctl name="QUAT_MI2S_RX Audio Mixer MultiMedia14" value="0" />
     <ctl name="QUAT_MI2S_RX Audio Mixer MultiMedia15" value="0" />
     <ctl name="QUAT_MI2S_RX Audio Mixer MultiMedia16" value="0" />
-    <ctl name="QUAT_MI2S_RX_Voice Mixer CSVoice" value="0" />
-    <ctl name="QUAT_MI2S_RX_Voice Mixer Voice2" value="0" />
-    <ctl name="QUAT_MI2S_RX_Voice Mixer VoLTE" value="0" />
     <ctl name="QUAT_MI2S_RX_Voice Mixer Voip" value="0" />
-    <ctl name="QUAT_MI2S_RX_Voice Mixer VoWLAN" value="0" />
     <ctl name="QUAT_MI2S_RX_Voice Mixer VoiceMMode1" value="0" />
     <ctl name="QUAT_MI2S_RX_Voice Mixer VoiceMMode2" value="0" />
     <ctl name="QUAT_MI2S_RX Audio Mixer MultiMedia4" value="0" />
@@ -660,8 +625,6 @@
     <ctl name="Ultrasound RampDown" value="Off" />
     <ctl name="Ultrasound Microphone Index" value="0" />
     <ctl name="Ultrasound Log Level" value="4" />
-    <!-- yewenliang@MM.Audio, 2019/07/23,add for set bob mode and voltage  -->
-    <ctl name="Bob Regulator" value="Disable" />
     <!-- #endif -->
     <ctl name="MultiMedia16 Mixer SLIM_0_TX" value="0" />
     <ctl name="MultiMedia16 Mixer SLIM_7_TX" value="0" />
@@ -672,7 +635,6 @@
     <ctl name="QUAT_MI2S_RX Port Mixer SLIM_0_TX" value="0"/>
 
     <!-- Initialzing the controls -->
-    <ctl name="GSM mode Enable" value="OFF" />
     <ctl name="MultiMedia1 Output Channel2" id ="0" value="0" />
     <ctl name="MultiMedia1 Output Channel2" id ="1" value="0" />
     <ctl name="MultiMedia1 Output Channel2" id ="2" value="0" />
@@ -704,7 +666,6 @@
 
     <!-- These are audio route (FE to BE) specific mixer settings -->
     <path name="gsm-mode">
-        <ctl name="GSM mode Enable" value="ON" />
     </path>
 
     <!-- #ifdef -->
@@ -1027,7 +988,6 @@
     </path>
 
     <path name="low-latency-playback resume">
-        <ctl name="MultiMedia5_RX QOS Vote" value="Enable" />
     </path>
 
     <path name="low-latency-playback speaker-and-bt-sco">
@@ -2313,7 +2273,7 @@
 <!-- #ifdef  -->
 <!-- wangdongdong@MultiMediaService,2016/10/01,add i2s path-->
     <path name="voicemmode1-call quat_i2s">
-        <ctl name="VOC_EXT_EC MUX" value="QUAT_MI2S_RX" />
+        <ctl name="VOC_EXT_EC MUX" value="NONE" />
         <ctl name="QUAT_MI2S_RX_Voice Mixer VoiceMMode1" value="1" />
         <ctl name="VoiceMMode1_Tx Mixer SLIM_0_TX_MMode1" value="1" />
     </path>
@@ -2383,7 +2343,7 @@
 <!-- #ifdef  -->
 <!-- wangdongdong@MultiMediaService,2016/10/01,add i2s path-->
     <path name="voicemmode2-call quat_i2s">
-        <ctl name="VOC_EXT_EC MUX" value="QUAT_MI2S_RX" />
+        <ctl name="VOC_EXT_EC MUX" value="NONE" />
         <ctl name="QUAT_MI2S_RX_Voice Mixer VoiceMMode2" value="1" />
         <ctl name="VoiceMMode2_Tx Mixer SLIM_0_TX_MMode2" value="1" />
     </path>
@@ -2598,7 +2558,7 @@
         <ctl name="MultiMedia1 Output Channel1" id="0" value="16384" />
         <ctl name="MultiMedia1 Output Channel1" id="1" value="16384" />
         <ctl name="MultiMedia1 Channel Mixer" value="Enable" />
-        <ctl name="MultiMedia1 Channel1" value="USB_AUDIO_TX" />
+        <ctl name="MultiMedia1 Channel1" value="USB_TX" />
         <ctl name="MultiMedia1 Channel2" value="AFE_LOOPBACK_TX" />
     </path>
 
@@ -2609,7 +2569,6 @@
         <ctl name="EC Reference Channels" value="One" />
         <ctl name="EC Reference Bit Format" value="S16_LE" />
         <ctl name="EC Reference SampleRate" value="48000" />
-        <ctl name="SLIM_1_TX Channels" value="One" />
         <ctl name="AFE_LOOPBACK_TX Channels" value="One" />
         <ctl name="MultiMedia1 Channels" value="1" />
         <ctl name="MultiMedia1 Channel Rule" value="2" />
@@ -2789,10 +2748,6 @@
         <ctl name="SLIM_0_RX Channels" value="One" />
         <ctl name="RX INT8_1 MIX1 INP0" value="RX1" />
         <ctl name="COMP8 Switch" value="1" />
-        <ctl name="SpkrRight COMP Switch" value="1" />
-        <ctl name="SpkrRight BOOST Switch" value="1" />
-        <ctl name="SpkrRight VISENSE Switch" value="1" />
-        <ctl name="SpkrRight SWR DAC_Port Switch" value="1" />
     </path>
 
     <path name="speaker-qrd">
@@ -2915,15 +2870,13 @@
 
 <!-- ifdef  -->
     <path name="handset">
-        <ctl name="stereo Profile" value="receive" />
+        <ctl name="stereo Profile" value="receiver" />
         <ctl name="TFA_CHIP_SELECTOR" value="3" />
         <ctl name="Ultrasound Mode" value="701" />
-        <!-- yewenliang@MM.Audio, 2019/07/23,add for set bob mode and voltage  -->
-        <ctl name="Bob Regulator" value="Enable" />
     </path>
 
     <path name="ultrasound-reveier-mode">
-        <ctl name="stereo Profile" value="receive" />
+        <ctl name="stereo Profile" value="receiver" />
         <ctl name="TFA_CHIP_SELECTOR" value="3" />
         <ctl name="Ultrasound Mode" value="701" />
     </path>
@@ -3122,10 +3075,8 @@
         <ctl name="CDC_IF RX0 MUX" value="SLIM RX0" />
         <ctl name="SLIM_0_RX Channels" value="One" />
         <ctl name="RX INT7_1 MIX1 INP0" value="RX0" />
-        <ctl name="SpkrLeft SWR DAC_Port Switch" value="1" />
         <ctl name="ANC OUT EAR SPKR Enable Switch" value="1" />
         <ctl name="ANC SPKR PA Enable Switch" value="1" />
-        <ctl name="SpkrLeft WSA PA Gain" value="G_6_DB" />
     </path>
 
     <path name="headphones">
@@ -4548,10 +4499,6 @@
         <path name="incall_music_uplink" />
     </path>
 
-    <path name="incall_music_uplink afe-proxy">
-        <path name="incall_music_uplink" />
-    </path>
-
     <path name="incall_music_uplink2">
         <ctl name="Incall_Music_2 Audio Mixer MultiMedia9" value="1" />
     </path>
@@ -4621,10 +4568,6 @@
     </path>
 
     <path name="incall_music_uplink2 bt-a2dp">
-        <path name="incall_music_uplink2" />
-    </path>
-
-    <path name="incall_music_uplink2 afe-proxy">
         <path name="incall_music_uplink2" />
     </path>
 
