@@ -187,7 +187,8 @@
     <ctl name="AFE_LOOPBACK_TX Channels" value="One" />
     <ctl name="MultiMedia1 Channels" value="1" />
     <ctl name="MultiMedia1 Channel Rule" value="2" />
-    <ctl name="MultiMedia1 Output Channel1" value="0 0" />
+    <ctl name="MultiMedia1 Output Channel1" id="0" value="0" />
+    <ctl name="MultiMedia1 Output Channel1" id="1" value="0" />
     <ctl name="MultiMedia1 Channel Mixer" value="Disable" />
     <ctl name="MultiMedia1 Channel1" value="ZERO" />
     <ctl name="MultiMedia1 Channel2" value="ZERO" />
@@ -2594,7 +2595,8 @@
         <ctl name="AFE_LOOPBACK_TX Channels" value="One" />
         <ctl name="MultiMedia1 Channels" value="1" />
         <ctl name="MultiMedia1 Channel Rule" value="2" />
-        <ctl name="MultiMedia1 Output Channel1" value="16384 16384" />
+        <ctl name="MultiMedia1 Output Channel1" id="0" value="16384" />
+        <ctl name="MultiMedia1 Output Channel1" id="1" value="16384" />
         <ctl name="MultiMedia1 Channel Mixer" value="Enable" />
         <ctl name="MultiMedia1 Channel1" value="USB_AUDIO_TX" />
         <ctl name="MultiMedia1 Channel2" value="AFE_LOOPBACK_TX" />
@@ -2611,7 +2613,8 @@
         <ctl name="AFE_LOOPBACK_TX Channels" value="One" />
         <ctl name="MultiMedia1 Channels" value="1" />
         <ctl name="MultiMedia1 Channel Rule" value="2" />
-        <ctl name="MultiMedia1 Output Channel1" value="16384 16384" />
+        <ctl name="MultiMedia1 Output Channel1" id="0" value="16384" />
+        <ctl name="MultiMedia1 Output Channel1" id="1" value="16384" />
         <ctl name="MultiMedia1 Channel Mixer" value="Enable" />
         <ctl name="MultiMedia1 Channel1" value="SLIM_1_TX" />
         <ctl name="MultiMedia1 Channel2" value="AFE_LOOPBACK_TX" />
@@ -2974,7 +2977,7 @@
         <ctl name="CDC_IF TX5 MUX" value="DEC5" />
         <ctl name="ADC MUX5" value="AMIC" />
         <ctl name="AMIC MUX5" value="ADC4" />
-        <ctl name="AMIC4_5 SEL" vlaue="AMIC4" />
+        <ctl name="AMIC4_5 SEL" value="AMIC4" />
         <ctl name="CDC_IF TX6 MUX" value="DEC6" />
         <ctl name="ADC MUX6" value="AMIC" />
         <ctl name="AMIC MUX6" value="ADC3" />
@@ -2988,7 +2991,7 @@
         <ctl name="CDC_IF TX5 MUX" value="DEC5" />
         <ctl name="ADC MUX5" value="AMIC" />
         <ctl name="AMIC MUX5" value="ADC4" />
-        <ctl name="AMIC4_5 SEL" vlaue="AMIC4" />
+        <ctl name="AMIC4_5 SEL" value="AMIC4" />
         <ctl name="ADC4 Volume" value="6" />
     </path>
 <!--endif -->
@@ -3054,7 +3057,7 @@
         <ctl name="CDC_IF TX5 MUX" value="DEC5" />
         <ctl name="ADC MUX5" value="AMIC" />
         <ctl name="AMIC MUX5" value="ADC4" />
-        <ctl name="AMIC4_5 SEL" vlaue="AMIC4" />
+        <ctl name="AMIC4_5 SEL" value="AMIC4" />
         <ctl name="CDC_IF TX6 MUX" value="DEC6" />
         <ctl name="ADC MUX6" value="AMIC" />
         <ctl name="AMIC MUX6" value="ADC3" />
@@ -3654,7 +3657,7 @@
         <ctl name="CDC_IF TX8 MUX" value="DEC8" />
         <ctl name="ADC MUX8" value="AMIC" />
         <ctl name="AMIC MUX8" value="ADC4" />
-        <ctl name="AMIC4_5 SEL" vlaue="AMIC4" />
+        <ctl name="AMIC4_5 SEL" value="AMIC4" />
         <ctl name="SLIM_0_TX Channels" value="Two" />
 <!-- #endif -->
     </path>
